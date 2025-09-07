@@ -1,0 +1,462 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #0f0f0f;
+  color: #f0f0f0;
+}
+
+header {
+  background-color: #1a1a1a;
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav h1 {
+  color: #ffd700;
+  font-size: 1.8rem;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 1rem;
+}
+
+nav a {
+  color: #ccc;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: #ffd700;
+}
+
+.hero {
+  text-align: center;
+  padding: 4rem 2rem;
+  background: linear-gradient(to right, #1a1a1a, #333);
+}
+
+.hero h2 {
+  font-size: 2.5rem;
+  color: #fff;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  margin: 1rem 0;
+}
+
+.hero .hero-description {
+  text-align: justify;
+  max-width: 960px; /* Ancho máximo para mejor legibilidad */
+  /* Centramos el bloque de texto horizontalmente */
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.btn {
+  background-color: #ffd700;
+  color: #000;
+  padding: 0.8rem 1.5rem;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.info {
+  padding: 2rem;
+  border-bottom: 1px solid #333;
+}
+
+.info h3 {
+  color: #ffd700;
+}
+
+.contact {
+  padding: 2rem;
+  background-color: #1a1a1a;
+}
+
+footer {
+  text-align: center;
+  padding: 1rem;
+  background-color: #000;
+  color: #999;
+}
+
+nav {
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-right: 4rem; /* espacio para el logo */
+}
+
+.nav-logo {
+  position: absolute;
+  top: 10px;
+  right: -690px;
+}
+
+.logo {
+  height: 220px;
+  width: auto;
+}
+
+.logo:hover {
+  transform: scale(1.05);
+  transition: transform 0.3s ease;
+}
+
+.fundador-container {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  gap: 2rem;
+  margin-top: 1rem;
+  flex-wrap: wrap;
+}
+
+.fundador-img {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #d4af37; /* dorado */
+}
+
+.fundador-texto {
+  max-width: 600px;
+  color: #e0e0e0;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.fundador-texto p {
+  margin-bottom: 1rem;
+}
+
+.frase-cierre {
+  font-style: italic;
+  font-weight: 500;
+  color: #ffd700;
+  margin-top: 1.5rem;
+}
+
+.firma {
+  margin-top: 2rem;
+  text-align: left;
+}
+
+.firma-img {
+  width: 180px;
+  height: auto;
+  margin-bottom: 0.5rem;
+}
+
+.firma-img {
+  width: 180px;
+  height: auto;
+  margin-bottom: 0.5rem;
+  background: transparent;
+  filter: drop-shadow(0 0 4px white);
+}
+
+.firma-img:hover {
+  filter: drop-shadow(0 0 6px #ffffff);
+  transform: scale(1.02);
+  transition: all 0.3s ease;
+}
+
+.contenedor-del-boton {
+  text-align: center;
+  margin-top: 0rem;
+}
+
+.bootcamp-btn {
+  margin-top: 0rem;
+  display: inline-block;
+  background-color: #d4af37;
+  color: #000;
+  padding: 0.8rem 1.5rem;
+  border-radius: 5px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.bootcamp-section {
+  background-color: #0f0f0f;
+  color: #f0f0f0;
+  padding: 4rem 2rem;
+  text-align: center;
+}
+
+.bootcamp-container {
+  max-width: 400px;
+  margin: 0 auto;
+  background-color: #1a1a1a;
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 0 20px #d4af37;
+}
+
+.bootcamp-logo {
+  width: 80px;
+  margin-bottom: 1rem;
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.login-form label {
+  text-align: left;
+  font-weight: bold;
+  color: #ffd700;
+}
+
+.login-form input {
+  padding: 0.5rem;
+  border: none;
+  border-radius: 5px;
+  background-color: #333;
+  color: #fff;
+}
+
+.captcha p {
+  font-size: 0.9rem;
+  color: #ccc;
+}
+
+.form-links {
+  text-align: right;
+  font-size: 0.9rem;
+}
+
+.form-links a {
+  color: #c0c0c0;
+  text-decoration: underline;
+}
+
+.login-form button {
+  background-color: #ffd700;
+  color: #000;
+  padding: 0.7rem;
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* --- Estilos del Formulario de Registro --- */
+#register-section .bootcamp-container {
+  max-width: 800px; /* Hacemos el contenedor más ancho */
+  transition: max-width 0.3s ease-in-out;
+}
+
+.register-form {
+  display: grid;
+  grid-template-columns: 1fr 1fr; /* Dos columnas iguales */
+  gap: 1rem 1.5rem; /* Espacio entre filas y columnas */
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+}
+
+.form-group label {
+  margin-bottom: 0.5rem;
+  font-weight: bold;
+  color: #ffd700;
+}
+
+.form-group input,
+.form-group select {
+  width: 100%;
+  padding: 0.8rem;
+  border: 1px solid #444;
+  border-radius: 5px;
+  background-color: #333;
+  color: #fff;
+  box-sizing: border-box; /* Asegura que el padding no afecte el ancho total */
+  font-size: 1rem;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+  outline: none;
+  border-color: #ffd700;
+  box-shadow: 0 0 5px rgba(255, 215, 0, 0.5);
+}
+
+/* Clase para elementos que ocupan todo el ancho */
+.form-group-full {
+  grid-column: 1 / -1;
+}
+
+.register-form > button,
+.register-form > .form-links {
+  grid-column: 1 / -1; /* El botón y el enlace ocupan todo el ancho */
+}
+
+.register-form > button {
+  margin-top: 1rem; /* Espacio extra sobre el botón */
+}
+
+/* --- Responsividad para el formulario de registro --- */
+@media (max-width: 768px) {
+  .register-form {
+    grid-template-columns: 1fr; /* Una sola columna en pantallas pequeñas */
+  }
+}
+
+/* --- Estilos del Dashboard --- */
+.dashboard-main {
+  padding: 2rem;
+}
+
+.dashboard {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+  border-bottom: 1px solid #333;
+  padding-bottom: 1rem;
+}
+
+.dashboard-header h2 {
+  color: #ffd700;
+  margin: 0;
+}
+
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+}
+
+.dashboard-card {
+  background-color: #1a1a1a;
+  padding: 1.5rem;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+  border-left: 4px solid #ffd700;
+}
+
+.dashboard-card h3 {
+  margin-top: 0;
+  color: #ffd700;
+  border-bottom: 1px solid #333;
+  padding-bottom: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+/* Progress Bar */
+.progress-bar-container {
+  width: 100%;
+  background-color: #333;
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+.progress-bar {
+  background-color: #ffd700;
+  color: #000;
+  padding: 0.5rem;
+  text-align: center;
+  font-weight: bold;
+  white-space: nowrap;
+  transition: width 0.5s ease-in-out;
+}
+
+/* Modules List */
+.modules-card ul {
+  list-style: none;
+  padding: 0;
+}
+
+.modules-card li {
+  margin-bottom: 0.5rem;
+}
+
+.modules-card a {
+  color: #f0f0f0;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.modules-card a:hover {
+  color: #ffd700;
+}
+
+/* Calendar & Messages */
+.calendar-card p, .messages-card p {
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.calendar-card .btn {
+  margin-top: 1rem;
+  display: inline-block;
+}
+
+#logout-btn {
+  background-color: #555;
+  color: #fff;
+}
+
+#logout-btn:hover {
+  background-color: #c00;
+}
+
+/* --- Estilos de Mensajes del Dashboard --- */
+.message-item {
+    border-bottom: 1px solid #333;
+    padding-bottom: 1rem;
+    margin-bottom: 1rem;
+}
+
+.message-item:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+}
+
+.message-item small {
+    color: #888;
+    display: block;
+    margin-top: 0.5rem;
+}
+
+.send-message-form {
+    margin-top: 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.send-message-form textarea,
+.send-message-form input {
+    width: 95%;
+    padding: 0.5rem;
+    border: 1px solid #444;
+    border-radius: 5px;
+    background-color: #333;
+    color: #fff;
+}
+
+.send-message-form button {
+    align-self: flex-start;
+}

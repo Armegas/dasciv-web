@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DASCIV | Dashboard</title>
+    <link rel="icon" href="favicon.ico" type="image/x-icon" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="nav-left">
+                <h1>DASCIV - Dashboard</h1>
+            </div>
+            <div class="nav-logo">
+                <img src="logo-dasciv.png" alt="Logo DASCIV" class="logo" />
+            </div>
+        </nav>
+    </header>
+
+    <main class="dashboard-main">
+        <section class="dashboard">
+            <div class="dashboard-header">
+                <h2 id="welcome-message">Bienvenido...</h2>
+                <button id="logout-btn" class="btn">Cerrar Sesión</button>
+            </div>
+    
+            <div class="dashboard-grid">
+                <div class="dashboard-card progress-card">
+                    <h3>Progreso del Bootcamp</h3>
+                    <div class="progress-bar-container">
+                        <div class="progress-bar" style="width: 40%;">40%</div>
+                    </div>
+                </div>
+    
+                <div id="modules-card" class="dashboard-card modules-card">
+                    <h3>Módulos Activos</h3>
+                    <ul>
+                        <li><a href="#">Python para Ciencia de Datos</a></li>
+                        <li><a href="#">Estadística Aplicada</a></li>
+                        <li><a href="#">Machine Learning</a></li>
+                    </ul>
+                </div>
+    
+                <div class="dashboard-card calendar-card">
+                    <h3>Próxima Clase</h3>
+                    <p>Viernes 30 de agosto – 10:00 AM</p>
+                    <a href="#" id="join-class-btn" class="btn" target="_blank">Unirse a la clase</a>
+                </div>
+    
+                <div id="messages-card" class="dashboard-card messages-card">
+                    <h3>Mensajes del Equipo</h3>
+                    <div id="messages-content">
+                        <p>No tienes mensajes nuevos.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Panel de Administración (inicialmente oculto) -->
+        <section id="admin-panel" class="dashboard" style="display: none;">
+            <!-- El contenido se generará con JavaScript -->
+        </section>
+        <!-- Panel de Super Administración (inicialmente oculto) -->
+        <section id="superadmin-panel" class="dashboard" style="display: none;">
+            <!-- El contenido se generará con JavaScript -->
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 DASCIV. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="dashboard.js"></script>
+</body>
+</html>

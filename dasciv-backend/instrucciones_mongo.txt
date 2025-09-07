@@ -1,0 +1,29 @@
+Solución 1: Instalar MongoDB Community Server (Recomendado)
+Esta es la solución correcta y permanente. Necesitas instalar el servidor de MongoDB en tu sistema.
+
+Ve a la página oficial de instalación de MongoDB: https://www.mongodb.com/docs/manual/installation/
+
+Selecciona tu sistema operativo. Si usas una distribución basada en Debian como Ubuntu, esta es la guía específica:
+
+Guía para Ubuntu: https://www.mongodb.com/docs/manual/tutorial/install-mongodb-on-ubuntu/
+Sigue los pasos de la guía. Una vez instalado, podrás iniciar el servidor con el comando que falló antes:
+
+bash
+sudo systemctl start mongod
+(O sudo systemctl start mongodb si ese es el nombre del servicio en tu sistema).
+
+Solución 2: Usar Docker (Una alternativa moderna y rápida)
+Si tienes Docker instalado (o no te importa instalarlo), esta es una forma muy rápida y limpia de tener una base de datos MongoDB funcionando para desarrollo.
+
+Abre tu terminal y ejecuta este único comando:
+
+bash
+docker run --name dasciv-mongo -p 27017:27017 -d mongo
+Este comando descarga la imagen oficial de MongoDB y la ejecuta en segundo plano. Tu base de datos estará disponible en localhost:27017, que es justo lo que tu archivo .env espera.
+
+Para detener la base de datos más tarde, puedes usar:
+docker stop dasciv-mongo
+
+
+Para volver a iniciarla en el futuro:
+docker start dasciv-mongo
